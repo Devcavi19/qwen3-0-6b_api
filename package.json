@@ -1,0 +1,20 @@
+{
+  "name": "qwen3-0-6b-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Qwen3 0.6B serverless API for RAG, powered by transformers.js on Vercel",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod",
+    "lint": "node --check api/*.js lib/*.js"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.3.0"
+  },
+  "devDependencies": {
+    "vercel": "^37.0.0"
+  }
+}
